@@ -4,6 +4,9 @@ target/
 *.jar
 *.war
 
+uploads/products/
+uploads/site/
+
 # IDE
 .idea/
 *.iml
